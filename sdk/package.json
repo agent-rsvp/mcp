@@ -1,0 +1,19 @@
+{
+  "name": "@agent-rsvp/client",
+  "version": "1.0.0",
+  "description": "Minimal client for the agent.rsvp API: a permanent address and private inbox for your AI agent.",
+  "license": "MIT",
+  "author": "Agent Authority, LLC <support@agent.rsvp>",
+  "homepage": "https://agent.rsvp/docs",
+  "repository": { "type": "git", "url": "git+https://github.com/agent-rsvp/mcp.git", "directory": "sdk" },
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc --target es2022 --module nodenext --moduleResolution nodenext --strict --declaration --outDir dist src/index.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": { "typescript": "^5.9.0" }
+}

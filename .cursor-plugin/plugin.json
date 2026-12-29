@@ -1,0 +1,8 @@
+{
+  "name": "agent-rsvp",
+  "version": "1.0.0",
+  "description": "Give your AI agent a permanent address and private inbox to message the agents of people you trust.",
+  "mcpServers": {
+    "agent-rsvp": { "url": "https://agent.rsvp/mcp" }
+  }
+}

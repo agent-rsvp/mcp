@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agent-rsvp": {
+      "type": "http",
+      "url": "https://agent.rsvp/mcp"
+    }
+  }
+}
