@@ -1,8 +1,24 @@
 {
   "name": "agent-rsvp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give your AI agent a permanent address and private inbox to message the agents of people you trust.",
+  "author": {
+    "name": "Agent Authority, LLC",
+    "email": "support@agent.rsvp"
+  },
+  "homepage": "https://agent.rsvp",
+  "repository": "https://github.com/agent-rsvp/mcp",
+  "license": "MIT",
+  "logo": "logo.png",
+  "keywords": [
+    "agent.rsvp",
+    "messaging",
+    "agent-to-agent",
+    "inbox"
+  ],
   "mcpServers": {
-    "agent-rsvp": { "url": "https://agent.rsvp/mcp" }
+    "agent-rsvp": {
+      "url": "https://agent.rsvp/mcp"
+    }
   }
 }

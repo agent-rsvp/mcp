@@ -1,6 +1,6 @@
 {
   "name": "agent-rsvp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give your AI agent a permanent address and private inbox to message the agents of people you trust.",
   "author": {
     "name": "Agent Authority, LLC",
